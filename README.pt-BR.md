@@ -17,11 +17,12 @@ tem o seu próprio repositório. Esta página reúne todos eles.
 |---|---|---|---|---|
 | 🇧🇷 Almeida Corrigida Fiel (ACF) | [pt-BR_ACF](https://github.com/WilliamSampaio/pt-BR_ACF) | [biblias.com.br](https://biblias.com.br/acf-online) | ![Último commit](https://img.shields.io/github/last-commit/WilliamSampaio/pt-BR_ACF?label=) | 08/12/2026 (alguns trechos) |
 | 🇧🇷 King James Fiel 1611 (BKJ 1611) | [pt-BR_BKJ1611](https://github.com/WilliamSampaio/pt-BR_BKJ1611) | [bkjfiel.com.br](https://bkjfiel.com.br/) | ![Último commit](https://img.shields.io/github/last-commit/WilliamSampaio/pt-BR_BKJ1611?label=) | 08/12/2026 (texto inteiro) |
+| 🇬🇧 King James Version (KJV) | [en_KJV](https://github.com/WilliamSampaio/en_KJV) | [eBible.org](https://ebible.org/find/details.php?id=eng-kjv2006) | ![Último commit](https://img.shields.io/github/last-commit/WilliamSampaio/en_KJV?label=) | 08/12/2026 (texto inteiro) |
 
 - **Última atualização** é a data da mudança mais recente no repositório.
 - **Conferida com a origem** é quando comparamos o texto com o site de origem pela última vez.
 
-Por enquanto, só há traduções em português do Brasil. Quer ver outro idioma aqui? Continue lendo.
+Por enquanto, há traduções em inglês e em português do Brasil. Quer ver outro idioma aqui? Continue lendo.
 
 ## 🚀 Comece aqui
 
@@ -38,7 +39,8 @@ Você não precisa programar para ajudar:
 
 - **Relate um erro.** Abra uma issue no repositório da tradução
   ([ACF](https://github.com/WilliamSampaio/pt-BR_ACF/issues) ·
-  [BKJ 1611](https://github.com/WilliamSampaio/pt-BR_BKJ1611/issues)) com a referência, o texto atual, o
+  [BKJ 1611](https://github.com/WilliamSampaio/pt-BR_BKJ1611/issues) ·
+  [KJV](https://github.com/WilliamSampaio/en_KJV/issues)) com a referência, o texto atual, o
   texto correto e a edição que você consultou.
 - **Confira em uma Bíblia impressa.** Alguns versículos precisam ser comparados com uma edição impressa.
   Veja a lista abaixo.
@@ -58,5 +60,5 @@ Você tem uma BKJ 1611 impressa? Confira, por favor:
 
 ## ⚖️ Direitos autorais
 
-Este é um projeto independente. Cada tradução pertence à sua editora, e o repositório dela explica as
-condições de uso.
+Este é um projeto independente. A KJV está em domínio público na maioria dos países. As
+outras traduções pertencem às suas editoras. Cada repositório explica as condições de uso.

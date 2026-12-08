@@ -17,11 +17,12 @@ own repository. This page brings them together.
 |---|---|---|---|---|
 | 🇧🇷 Almeida Corrigida Fiel (ACF) | [pt-BR_ACF](https://github.com/WilliamSampaio/pt-BR_ACF) | [biblias.com.br](https://biblias.com.br/acf-online) | ![Last commit](https://img.shields.io/github/last-commit/WilliamSampaio/pt-BR_ACF?label=) | 2026-12-08 (some passages) |
 | 🇧🇷 King James Fiel 1611 (BKJ 1611) | [pt-BR_BKJ1611](https://github.com/WilliamSampaio/pt-BR_BKJ1611) | [bkjfiel.com.br](https://bkjfiel.com.br/) | ![Last commit](https://img.shields.io/github/last-commit/WilliamSampaio/pt-BR_BKJ1611?label=) | 2026-12-08 (full text) |
+| 🇬🇧 King James Version (KJV) | [en_KJV](https://github.com/WilliamSampaio/en_KJV) | [eBible.org](https://ebible.org/find/details.php?id=eng-kjv2006) | ![Last commit](https://img.shields.io/github/last-commit/WilliamSampaio/en_KJV?label=) | 2026-12-08 (full text) |
 
 - **Last update** is the date of the latest change in the repository.
 - **Checked against source** is when we last compared the text with the source website.
 
-Only Brazilian Portuguese is available for now. Want to see your language here? Read on.
+English and Brazilian Portuguese are available for now. Want to see your language here? Read on.
 
 ## 🚀 Get started
 
@@ -38,7 +39,8 @@ You don't need to be a programmer to help:
 
 - **Report an error.** Open an issue in the translation's repository
   ([ACF](https://github.com/WilliamSampaio/pt-BR_ACF/issues) ·
-  [BKJ 1611](https://github.com/WilliamSampaio/pt-BR_BKJ1611/issues)) with the reference, the current
+  [BKJ 1611](https://github.com/WilliamSampaio/pt-BR_BKJ1611/issues) ·
+  [KJV](https://github.com/WilliamSampaio/en_KJV/issues)) with the reference, the current
   text, the correct text and the edition you checked.
 - **Check a printed Bible.** Some verses need to be compared with a printed edition. See the list below.
 - **Suggest a translation**, in any language, by
@@ -57,5 +59,5 @@ Do you have a printed BKJ 1611? Please check:
 
 ## ⚖️ Copyright
 
-This is an independent project. Each translation belongs to its publisher, and its repository explains the
-terms of use.
+This is an independent project. The KJV is in the public domain in most countries. The
+other translations belong to their publishers. Each repository explains the terms of use.
