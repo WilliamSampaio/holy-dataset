@@ -15,9 +15,9 @@ tem o seu próprio repositório. Esta página reúne todos eles.
 
 | Tradução | Repositório | Origem | Última atualização | Conferida com a origem |
 |---|---|---|---|---|
+| 🇬🇧 King James Version (KJV) | [en_KJV](https://github.com/WilliamSampaio/en_KJV) | [eBible.org](https://ebible.org/find/details.php?id=eng-kjv2006) | ![Último commit](https://img.shields.io/github/last-commit/WilliamSampaio/en_KJV?label=) | 08/12/2026 (texto inteiro) |
 | 🇧🇷 Almeida Corrigida Fiel (ACF) | [pt-BR_ACF](https://github.com/WilliamSampaio/pt-BR_ACF) | [biblias.com.br](https://biblias.com.br/acf-online) | ![Último commit](https://img.shields.io/github/last-commit/WilliamSampaio/pt-BR_ACF?label=) | 08/12/2026 (alguns trechos) |
 | 🇧🇷 King James Fiel 1611 (BKJ 1611) | [pt-BR_BKJ1611](https://github.com/WilliamSampaio/pt-BR_BKJ1611) | [bkjfiel.com.br](https://bkjfiel.com.br/) | ![Último commit](https://img.shields.io/github/last-commit/WilliamSampaio/pt-BR_BKJ1611?label=) | 08/12/2026 (texto inteiro) |
-| 🇬🇧 King James Version (KJV) | [en_KJV](https://github.com/WilliamSampaio/en_KJV) | [eBible.org](https://ebible.org/find/details.php?id=eng-kjv2006) | ![Último commit](https://img.shields.io/github/last-commit/WilliamSampaio/en_KJV?label=) | 08/12/2026 (texto inteiro) |
 
 - **Última atualização** é a data da mudança mais recente no repositório.
 - **Conferida com a origem** é quando comparamos o texto com o site de origem pela última vez.
