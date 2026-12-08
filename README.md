@@ -13,10 +13,10 @@ own repository. This page brings them together.
 
 ## 🌍 Translations
 
-| | Translation | Repository | Source | Last update | Checked against source |
-|:-:|---|---|---|---|---|
-| 🇧🇷 | Almeida Corrigida Fiel (ACF) | [pt-BR_ACF](https://github.com/WilliamSampaio/pt-BR_ACF) | [biblias.com.br](https://biblias.com.br/acf-online) | ![Last commit](https://img.shields.io/github/last-commit/WilliamSampaio/pt-BR_ACF?label=) | 2026-12-08 (some passages) |
-| 🇧🇷 | King James Fiel 1611 (BKJ 1611) | [pt-BR_BKJ1611](https://github.com/WilliamSampaio/pt-BR_BKJ1611) | [bkjfiel.com.br](https://bkjfiel.com.br/) | ![Last commit](https://img.shields.io/github/last-commit/WilliamSampaio/pt-BR_BKJ1611?label=) | 2026-12-08 (full text) |
+| Translation | Repository | Source | Last update | Checked against source |
+|---|---|---|---|---|
+| 🇧🇷 Almeida Corrigida Fiel (ACF) | [pt-BR_ACF](https://github.com/WilliamSampaio/pt-BR_ACF) | [biblias.com.br](https://biblias.com.br/acf-online) | ![Last commit](https://img.shields.io/github/last-commit/WilliamSampaio/pt-BR_ACF?label=) | 2026-12-08 (some passages) |
+| 🇧🇷 King James Fiel 1611 (BKJ 1611) | [pt-BR_BKJ1611](https://github.com/WilliamSampaio/pt-BR_BKJ1611) | [bkjfiel.com.br](https://bkjfiel.com.br/) | ![Last commit](https://img.shields.io/github/last-commit/WilliamSampaio/pt-BR_BKJ1611?label=) | 2026-12-08 (full text) |
 
 - **Last update** is the date of the latest change in the repository.
 - **Checked against source** is when we last compared the text with the source website.
