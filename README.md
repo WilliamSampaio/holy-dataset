@@ -2,14 +2,14 @@
 
 **English** · [Português (Brasil)](README.pt-BR.md)
 
+Bible translations as simple JSON files, ready for apps, websites and research. Each translation has its
+own repository. This page brings them together.
+
 > **3** And they that be wise shall shine as the brightness of the firmament; and they that turn many to righteousness as the stars for ever and ever.
 >
 > **4** But thou, O Daniel, shut up the words, and seal the book, *even* to the time of the end: many shall run to and fro, and knowledge shall be increased.
 >
 > — **Daniel 12:3-4** (KJV)
-
-Bible translations as simple JSON files, ready for apps, websites and research. Each translation has its
-own repository. This page brings them together.
 
 Usage rights differ by translation. The ACF and BKJ 1611 texts are controlled by their publishers; check
 each translation's copyright section before redistributing or publishing the text.
