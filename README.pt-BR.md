@@ -2,14 +2,14 @@
 
 [English](README.md) · **Português (Brasil)**
 
+Traduções da Bíblia em arquivos JSON simples, prontos para aplicativos, sites e pesquisas. Cada tradução
+tem o seu próprio repositório. Esta página reúne todos eles.
+
 > **3** Os que forem sábios, pois, resplandecerão como o fulgor do firmamento; e os que a muitos ensinam a justiça, como as estrelas sempre e eternamente.
 >
 > **4** E tu, Daniel, encerra estas palavras e sela este livro, até ao fim do tempo; muitos correrão de uma parte para outra, e o conhecimento se multiplicará.
 >
 > — **Daniel 12:3-4** (ACF)
-
-Traduções da Bíblia em arquivos JSON simples, prontos para aplicativos, sites e pesquisas. Cada tradução
-tem o seu próprio repositório. Esta página reúne todos eles.
 
 Os direitos de uso variam por tradução. Os textos ACF e BKJ 1611 pertencem às respectivas editoras;
 consulte a seção de direitos autorais de cada tradução antes de redistribuir ou publicar o texto.
